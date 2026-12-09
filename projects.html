@@ -74,7 +74,23 @@
         </div>
       </article>
 
+      <!-- NEW: Camera Calibration (no public repo link yet — add data-href + GitHub button when ready) -->
       <article class="card3d" style="--n:2"
+               tabindex="0" aria-label="Camera Calibration From Scratch project">
+        <div class="card-arrow" aria-hidden="true">↗</div>
+        <div class="proj-num">PROJECT 03</div>
+        <h3>Camera Calibration From Scratch</h3>
+        <div class="proj-tags">
+          <span class="tag">Python</span><span class="tag">Computer Vision</span>
+          <span class="tag">Zhang's Method</span><span class="tag">ChArUco</span>
+          <span class="tag">OpenCV</span><span class="tag">Robotics</span>
+        </div>
+        <div style="margin-top:1.4rem;">
+          <span class="btn btn-ghost" style="pointer-events:none;opacity:.6;">Mobile Robotics &nbsp;·&nbsp; In progress</span>
+        </div>
+      </article>
+
+      <article class="card3d" style="--n:3"
                data-href="research.html"
                tabindex="0" role="link" aria-label="Read more about the Event-Aware Air Quality Prediction research">
         <div class="card-arrow" aria-hidden="true">↗</div>
@@ -97,6 +113,9 @@
         A tool to extract meaningful insights from social media conversations — message patterns, sentiment trends, activity heatmaps, and more. Works across popular chat export formats.
       </p>
       <p class="summary" data-for="2">
+        Zhang's calibration pipeline built from scratch — corner detection, per-view homographies, closed-form intrinsics and joint refinement — validated against OpenCV on a standard ChArUco board, then extended to a custom board with cut-outs using ID-based correspondences. Studies how many views are enough and why fronto-parallel captures leave focal length poorly constrained despite a low reprojection error.
+      </p>
+      <p class="summary" data-for="3">
         Published research benchmarking RF, LSTM, CNN, and hybrid CNN-LSTM models for event-aware AQI prediction.
       </p>
     </div>
@@ -105,7 +124,7 @@
   <button class="spiral-nav-btn prev" aria-label="Previous project">‹</button>
   <button class="spiral-nav-btn next" aria-label="Next project">›</button>
 
-  
+
 </section>
 
 <script src="main.js"></script>
